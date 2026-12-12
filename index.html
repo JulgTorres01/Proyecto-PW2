@@ -2,7 +2,7 @@
 <html lang="es">
 
 <head>
-  {{> head-metas
+  {{> head-meta
   title="Importaciones Dimahe S.A. de C.V. | Repuestos Japoneses en Honduras"
   description="Distribuidora mayorista de repuestos automotrices 100% japoneses originales y marcas propias en Honduras.
   Cobertura en los 18 departamentos y más de 1,300 clientes."
@@ -12,16 +12,15 @@
 </head>
 
 <body>
+  {{> header}}
   <main id="main-content">
-    {{> header}}
     {{> hero}}
     {{> products-section}}
     {{> coverage-map}}
     {{> about-concept}}
     {{> news-section}}
-    {{> footer}}
   </main>
-
+  {{> footer}}
   <script type="module" src="/src/ts/main.ts"></script>
 </body>
 
