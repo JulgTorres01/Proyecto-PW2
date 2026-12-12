@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    {{> head-meta
+      title="Contáctanos | Importaciones Dimahe S.A. de C.V."
+      description="Contacta a Importaciones Dimahe S.A. de C.V. en Tegucigalpa, Honduras. Atención a clientes mayoristas en los 18 departamentos y alianzas con proveedores internacionales."
+      keywords="contacto Importaciones Dimahe, cotizar repuestos Honduras, ventas mayoristas Tegucigalpa, proveedores automotrices Japón"
+    }}
+  </head>
+  <body>
+    {{> header}}
+    <main id="main-content" class="page-contact">
+      <section class="page-banner">
+        <div class="container">
+          <h1 data-i18n="contact.page.title">Contáctanos</h1>
+          <p data-i18n="contact.page.subtitle">Atención a clientes mayoristas en Honduras y socios o proveedores internacionales. Escríbenos en español o inglés.</p>
+        </div>
+      </section>
+
+      <section class="contact-section container">
+        <div class="contact-grid">
+          <div class="contact-info-col">
+            <div class="contact-hq-card">
+              <h2 data-i18n="contact.hq.title">Oficina Central — Tegucigalpa</h2>
+              <ul class="contact-hq-list">
+                <li>
+                  <span data-i18n="contact.hq.type.label">Rubro</span>
+                  <strong data-i18n="contact.hq.type.value">Distribuidora Mayorista de Repuestos Automotrices</strong>
+                </li>
+                <li>
+                  <span data-i18n="contact.hq.location.label">Ubicación</span>
+                  <strong data-i18n="contact.hq.address">Tegucigalpa, Francisco Morazán, Honduras</strong>
+                </li>
+                <li>
+                  <span data-i18n="contact.hq.phone.label">Teléfono Principal</span>
+                  <a href="tel:+50431828671"><strong>+504 3182-8671</strong></a>
+                </li>
+                <li>
+                  <span data-i18n="contact.hq.whatsapp.label">WhatsApp Corporativo</span>
+                  <a href="https://wa.me/50431828671" target="_blank" rel="noopener noreferrer"><strong>+504 3182-8671 (WhatsApp)</strong></a>
+                </li>
+                <li>
+                  <span data-i18n="contact.hq.email.label">Correo Electrónico</span>
+                  <a href="mailto:Importaciones_h@hotmail.com"><strong>Importaciones_h@hotmail.com</strong></a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="contact-zones-card">
+              <h3 data-i18n="contact.zones.title">Líneas Directas por Zona</h3>
+              <div id="contact-zones-list" class="contact-zones-list"></div>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <h2 data-i18n="contact.form.title">Envíanos un Mensaje</h2>
+            <p data-i18n="contact.form.subtitle">¿Buscas cotizar al por mayor o coordinar una reunión comercial internacional? Completa el formulario.</p>
+
+            <form id="dimahe-contact-form" class="contact-form" novalidate>
+              <div class="form-field">
+                <label for="f-name" data-i18n="contact.form.name">Nombre completo / Empresa</label>
+                <input
+                  id="f-name"
+                  name="name"
+                  type="text"
+                  required
+                  aria-required="true"
+                  minlength="3"
+                  maxlength="120"
+                  autocomplete="organization"
+                  aria-describedby="err-name"
+                />
+                <span id="err-name" class="form-field__error" role="alert"></span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="f-email" data-i18n="contact.form.email">Correo electrónico</label>
+                  <input
+                    id="f-email"
+                    name="email"
+                    type="email"
+                    required
+                    aria-required="true"
+                    maxlength="150"
+                    autocomplete="email"
+                    aria-describedby="err-email"
+                  />
+                  <span id="err-email" class="form-field__error" role="alert"></span>
+                </div>
+                <div class="form-field">
+                  <label for="f-phone" data-i18n="contact.form.phone">Teléfono / WhatsApp</label>
+                  <input
+                    id="f-phone"
+                    name="phone"
+                    type="tel"
+                    maxlength="25"
+                    autocomplete="tel"
+                    aria-describedby="err-phone"
+                  />
+                  <span id="err-phone" class="form-field__error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="f-zone" data-i18n="contact.form.zone">Zona o País</label>
+                  <select id="f-zone" name="zone">
+                    <option value="Tegucigalpa">Tegucigalpa</option>
+                    <option value="Cortés / Yoro">Cortés / Yoro</option>
+                    <option value="Choluteca / Danlí / Comayagua / Talanga">Choluteca / Danlí / Comayagua / Talanga</option>
+                    <option value="Occidente (Santa Rosa / Copán)">Occidente (Santa Rosa / Copán)</option>
+                    <option value="Olancho / Atlántida / Colón">Olancho / Atlántida / Colón</option>
+                    <option value="Internacional" data-i18n="contact.form.zone.intl">Internacional / Proveedor Extranjero</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="f-subject" data-i18n="contact.form.subject">Tipo de consulta</label>
+                  <select id="f-subject" name="subject">
+                    <option value="Cotización Mayorista" data-i18n="contact.form.subject.wholesale">Cotización Mayorista (Honduras)</option>
+                    <option value="Reunión Internacional" data-i18n="contact.form.subject.intl">Reunión Comercial / Proveedor Internacional</option>
+                    <option value="Catálogo y Marcas" data-i18n="contact.form.subject.brands">Información de Marcas y Catálogo</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="f-message" data-i18n="contact.form.message">Mensaje o listado de repuestos</label>
+                <textarea
+                  id="f-message"
+                  name="message"
+                  rows="5"
+                  required
+                  aria-required="true"
+                  minlength="10"
+                  maxlength="2000"
+                  aria-describedby="err-message"
+                ></textarea>
+                <span id="err-message" class="form-field__error" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn-skew btn-skew--primary">
+                <span data-i18n="contact.form.submit">Enviar Solicitud</span>
+              </button>
+
+              <div id="contact-form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    {{> footer}}
+    <script type="module" src="/src/ts/main.ts"></script>
+  </body>
+</html>
