@@ -1,0 +1,128 @@
+<section id="cobertura" class="section-map">
+  <div id="honduras-map-section" class="container">
+    <header class="section-header">
+      <span class="section-eyebrow" data-i18n="map.eyebrow">Red Comercial Nacional</span>
+      <h2 class="section-heading" data-i18n="map.title">Cobertura en Honduras</h2>
+      <p class="section-lead" data-i18n="map.subtitle">
+        Selecciona tu departamento o zona en el mapa interactivo para ver el número directo del asesor de ventas de DIMAHE asignado a tu región.
+      </p>
+    </header>
+
+    <div class="map-layout">
+      <div class="hn-map-stage">
+        <div class="hn-map-stage__hint" data-i18n="map.hint">Haz clic en cualquier departamento del mapa</div>
+        <div id="map-tooltip" class="map-tooltip" role="status" aria-live="polite"></div>
+
+        <!-- Mapa SVG Interactivo de los 18 Departamentos de Honduras -->
+        <svg viewBox="0 0 820 460" class="hn-svg" role="img" aria-label="Mapa interactivo de departamentos de Honduras">
+          <!-- Islas de la Bahía -->
+          <g class="hn-dept" data-dept="islas-bahia" tabindex="0" role="button" aria-label="Islas de la Bahía">
+            <ellipse cx="385" cy="48" rx="22" ry="7" />
+            <ellipse cx="430" cy="36" rx="14" ry="5" />
+            <ellipse cx="330" cy="60" rx="10" ry="4" />
+          </g>
+          <!-- Cortés -->
+          <path class="hn-dept" data-dept="cortes" tabindex="0" role="button" aria-label="Cortés"
+            d="M210,82 L272,72 L292,118 L272,174 L232,172 L212,130 Z" />
+          <!-- Santa Bárbara -->
+          <path class="hn-dept" data-dept="santa-barbara" tabindex="0" role="button" aria-label="Santa Bárbara"
+            d="M150,122 L212,130 L232,172 L212,216 L154,210 L142,162 Z" />
+          <!-- Copán -->
+          <path class="hn-dept" data-dept="copan" tabindex="0" role="button" aria-label="Copán"
+            d="M68,162 L142,162 L154,210 L122,240 L76,225 L54,192 Z" />
+          <!-- Ocotepeque -->
+          <path class="hn-dept" data-dept="ocotepeque" tabindex="0" role="button" aria-label="Ocotepeque"
+            d="M42,212 L76,225 L108,248 L88,284 L42,272 L30,242 Z" />
+          <!-- Lempira -->
+          <path class="hn-dept" data-dept="lempira" tabindex="0" role="button" aria-label="Lempira"
+            d="M108,248 L154,210 L186,232 L172,306 L124,300 L88,284 Z" />
+          <!-- Intibucá -->
+          <path class="hn-dept" data-dept="intibuca" tabindex="0" role="button" aria-label="Intibucá"
+            d="M186,232 L236,226 L248,292 L208,314 L172,306 Z" />
+          <!-- Atlántida -->
+          <path class="hn-dept" data-dept="atlantida" tabindex="0" role="button" aria-label="Atlántida"
+            d="M272,72 L408,76 L418,118 L342,126 L292,118 Z" />
+          <!-- Yoro -->
+          <path class="hn-dept" data-dept="yoro" tabindex="0" role="button" aria-label="Yoro"
+            d="M292,118 L342,126 L418,118 L434,174 L350,192 L272,174 Z" />
+          <!-- Colón -->
+          <path class="hn-dept" data-dept="colon" tabindex="0" role="button" aria-label="Colón"
+            d="M408,76 L562,84 L574,136 L434,158 L418,118 Z" />
+          <!-- Gracias a Dios -->
+          <path class="hn-dept" data-dept="gracias-a-dios" tabindex="0" role="button" aria-label="Gracias a Dios"
+            d="M562,84 L758,154 L728,232 L610,256 L574,136 Z" />
+          <!-- Olancho -->
+          <path class="hn-dept" data-dept="olancho" tabindex="0" role="button" aria-label="Olancho"
+            d="M434,158 L574,136 L610,256 L516,294 L424,256 L434,174 Z" />
+          <!-- Comayagua -->
+          <path class="hn-dept" data-dept="comayagua" tabindex="0" role="button" aria-label="Comayagua"
+            d="M232,172 L272,174 L328,188 L322,262 L254,264 L236,226 L212,216 Z" />
+          <!-- La Paz -->
+          <path class="hn-dept" data-dept="la-paz" tabindex="0" role="button" aria-label="La Paz"
+            d="M236,226 L254,264 L310,264 L302,326 L248,324 L248,292 Z" />
+          <!-- Francisco Morazán -->
+          <path class="hn-dept" data-dept="francisco-morazan" tabindex="0" role="button" aria-label="Francisco Morazán (Tegucigalpa)"
+            d="M328,188 L424,194 L424,256 L402,322 L338,342 L302,326 L322,262 Z" />
+          <!-- El Paraíso -->
+          <path class="hn-dept" data-dept="el-paraiso" tabindex="0" role="button" aria-label="El Paraíso (Danlí)"
+            d="M424,256 L516,294 L486,356 L402,366 L402,322 Z" />
+          <!-- Valle -->
+          <path class="hn-dept" data-dept="valle" tabindex="0" role="button" aria-label="Valle"
+            d="M276,326 L338,342 L336,396 L282,386 L264,354 Z" />
+          <!-- Choluteca -->
+          <path class="hn-dept" data-dept="choluteca" tabindex="0" role="button" aria-label="Choluteca"
+            d="M338,342 L402,366 L418,418 L346,434 L336,396 Z" />
+
+          <!-- Etiquetas clave -->
+          <g class="hn-labels" pointer-events="none">
+            <text x="245" y="128">Cortés</text>
+            <text x="348" y="156">Yoro</text>
+            <text x="345" y="102">Atlántida</text>
+            <text x="488" y="120">Colón</text>
+            <text x="506" y="218">Olancho</text>
+            <text x="652" y="182">Gracias a Dios</text>
+            <text x="104" y="202">Copán</text>
+            <text x="278" y="226">Comayagua</text>
+            <text x="364" y="276" class="hn-label-capital">Tegucigalpa</text>
+            <text x="454" y="324">Danlí / El Paraíso</text>
+            <text x="372" y="398">Choluteca</text>
+          </g>
+          <circle cx="364" cy="290" r="5" class="hn-capital-pin" pointer-events="none" />
+        </svg>
+      </div>
+
+      <aside class="zone-card" aria-live="polite">
+        <div class="zone-card__header">
+          <span class="zone-card__eyebrow" data-i18n="map.selected.label">Zona Seleccionada</span>
+          <span id="zone-dept-badge" class="zone-card__dept-badge">Francisco Morazán</span>
+        </div>
+
+        <h3 id="zone-name" class="zone-card__title">Tegucigalpa (Sede Central)</h3>
+        <p id="zone-desc" class="zone-card__desc"></p>
+
+        <div class="zone-card__phone-box">
+          <span class="zone-card__phone-label" data-i18n="map.phone.label">Teléfono del Vendedor</span>
+          <strong id="zone-phone" class="zone-card__phone-num">+504 3328-3722</strong>
+        </div>
+
+        <div class="zone-card__cities-wrap">
+          <span class="zone-card__cities-label" data-i18n="map.cities.label">Ciudades y Departamentos Cubiertos</span>
+          <div id="zone-cities" class="zone-card__cities"></div>
+        </div>
+
+        <div class="zone-card__actions">
+          <a id="zone-call-link" href="tel:+50433283722" class="btn-skew btn-skew--primary">
+            <span data-i18n="map.btn.call">Llamar ahora</span>
+          </a>
+          <a id="zone-wa-link" href="https://wa.me/50433283722" target="_blank" rel="noopener noreferrer" class="btn-skew btn-skew--whatsapp">
+            <span data-i18n="map.btn.whatsapp">Escribir por WhatsApp</span>
+          </a>
+        </div>
+
+        <p class="zone-card__hq-note" data-i18n="map.hq.note">Oficina Central Tegucigalpa: +504 3182-8671</p>
+      </aside>
+    </div>
+
+    <div id="zone-pills" class="zone-pills-grid"></div>
+  </div>
+</section>

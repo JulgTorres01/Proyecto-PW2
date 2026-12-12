@@ -1,0 +1,41 @@
+.flex-center() {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.skew-button(@bg, @color, @border: transparent) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.8rem;
+  background: @bg;
+  color: @color;
+  border: 2px solid @border;
+  font-family: @font-display;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+  transform: skewX(-12deg);
+  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+
+  > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    transform: skewX(12deg);
+  }
+
+  &:hover {
+    transform: skewX(-12deg) translateY(-2px);
+    box-shadow: 0 8px 20px rgba(10, 31, 51, 0.18);
+  }
+}
+
+.card-surface() {
+  background: @color-white;
+  border: 1px solid @color-border;
+  border-radius: @radius-md;
+  box-shadow: @shadow-soft;
+}

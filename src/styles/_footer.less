@@ -1,0 +1,91 @@
+.site-footer {
+  background: @color-navy;
+  color: rgba(255, 255, 255, 0.85);
+  padding-top: 3.5rem;
+  border-top: 4px solid @color-red;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 2.5rem;
+    padding-bottom: 3rem;
+  }
+
+  &__logo-box {
+    display: inline-block;
+    background: @color-white;
+    padding: 0.5rem 0.85rem;
+    border-radius: @radius-sm;
+    margin-bottom: 1rem;
+
+    img {
+      height: 44px;
+      width: auto;
+    }
+  }
+
+  &__col {
+    h4 {
+      margin: 0 0 1rem;
+      font-family: @font-display;
+      color: @color-white;
+      font-size: 1rem;
+    }
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    a {
+      text-decoration: none;
+      color: rgba(255, 255, 255, 0.8);
+      &:hover {
+        color: @color-white;
+      }
+    }
+  }
+
+  &__bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 1.25rem 0;
+    font-size: 0.85rem;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.65);
+  }
+}
+
+.scroll-top-btn {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: @color-gray-dark;
+  color: @color-white;
+  font-size: 1.4rem;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, background 0.2s ease;
+
+  &.is-visible {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  &:hover {
+    background: @color-red;
+  }
+}
+
+@media (max-width: @bp-md) {
+  .site-footer__grid {
+    grid-template-columns: 1fr;
+  }
+}

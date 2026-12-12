@@ -1,0 +1,56 @@
+<section id="productos" class="section-products">
+  <div class="section-left-bar" aria-hidden="true"></div>
+  <div class="container">
+    {{!-- =======================================================================
+         BLOQUE 1 (PROTAGONISTA): CARRUSEL DE MARCAS DESTACADAS
+         Guarda los logos PNG/JPG en: public/images/brands/<nombre-marca>.png
+         ======================================================================= --}}
+    <div class="section-head-row">
+      <header class="section-header">
+        <span class="section-eyebrow">100% JAPAN OEM &amp; PROPIAS</span>
+        <h2 class="section-heading" data-i18n="brands.hero.title">Nuestras Marcas</h2>
+        <p class="section-lead" data-i18n="brands.hero.subtitle">
+          Distribuimos más de 125 marcas japonesas OEM reconocidas mundialmente y desarrollamos nuestras propias marcas de calidad comprobada.
+        </p>
+      </header>
+      <div class="carousel-controls">
+        <button id="brands-carousel-prev" class="carousel-btn" type="button" aria-label="Anterior">&#8592;</button>
+        <button id="brands-carousel-next" class="carousel-btn" type="button" aria-label="Siguiente">&#8594;</button>
+      </div>
+    </div>
+
+    <div id="home-brands-carousel" class="brands-carousel"></div>
+
+    <div class="section-cta-center section-cta-center--compact">
+      <a href="./productos.html?tab=brands" class="btn-skew btn-skew--primary">
+        <span data-i18n="brands.carousel.cta">Ver todas las marcas (126)</span>
+      </a>
+    </div>
+
+    {{!-- =======================================================================
+         BLOQUE 2: CARRUSEL DE LÍNEAS DE PRODUCTOS CON FOTOS
+         Guarda las fotos en: public/images/categories/motor.png, frenos.png, etc.
+         ======================================================================= --}}
+    <div class="section-head-row section-head-row--spaced">
+      <header class="section-header">
+        <span class="section-eyebrow">CATÁLOGO MAYORISTA</span>
+        <h2 class="section-heading" data-i18n="products.title">Marcas y Productos</h2>
+        <p class="section-lead" data-i18n="products.subtitle">
+          Más de 100 líneas de repuestos automotrices y más de 125 marcas internacionales y propias disponibles para distribución mayorista.
+        </p>
+      </header>
+      <div class="carousel-controls">
+        <button id="carousel-prev" class="carousel-btn" type="button" aria-label="Anterior">&#8592;</button>
+        <button id="carousel-next" class="carousel-btn" type="button" aria-label="Siguiente">&#8594;</button>
+      </div>
+    </div>
+
+    <div id="home-products-track" class="products-carousel"></div>
+
+    <div class="section-cta-center">
+      <a href="./productos.html?tab=parts" class="btn-skew btn-skew--outline-red">
+        <span data-i18n="products.cta">Ver catálogo completo y marcas</span>
+      </a>
+    </div>
+  </div>
+</section>

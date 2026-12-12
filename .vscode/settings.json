@@ -1,0 +1,8 @@
+{
+  "editor.tabSize": 2,
+  "editor.formatOnSave": true,
+  "files.associations": {
+    "*.hbs": "handlebars",
+    "*.less": "less"
+  }
+}
