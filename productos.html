@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marcas y Productos | Importaciones Dimahe S.A. de C.V.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:ital,wght@0,700;0,800;0,900;1,800&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-soft">
+    {{> header}}
+    <main id="catalog-page-root" class="page-catalog">
+      <section class="page-banner">
+        <div class="container">
+          <span class="page-banner__eyebrow">100% JAPAN OEM &amp; DISTRIBUCIÓN MAYORISTA</span>
+          <h1 data-i18n="products.page.title">Nuestras Marcas y Catálogo</h1>
+          <p data-i18n="products.page.subtitle">Explora nuestras marcas japonesas destacadas o filtra nuestras líneas de repuestos por categoría.</p>
+          <div class="catalog-tabs" role="tablist">
+            <button type="button" role="tab" class="catalog-tab is-active" data-catalog-tab="brands" data-i18n="products.tab.brands">Directorio de Marcas</button>
+            <button type="button" role="tab" class="catalog-tab" data-catalog-tab="parts" data-i18n="products.tab.parts">Líneas de Repuestos</button>
+          </div>
+        </div>
+      </section>
+
+      {{!-- =====================================================================
+           PANEL 1 (PRINCIPAL): MARCAS — CARRUSEL LIMPIO + DIRECTORIO FILTRABLE
+           ===================================================================== --}}
+      <section id="panel-brands" class="catalog-panel container">
+        <div class="catalog-subblock">
+          <div class="section-head-row">
+            <div class="catalog-subblock__head">
+              <h2 data-i18n="products.brands.heading">Marcas Destacadas</h2>
+              <p data-i18n="products.brands.sub">Importamos directamente de fabricantes japoneses OEM y desarrollamos nuestras propias líneas garantizadas.</p>
+            </div>
+            <div class="carousel-controls">
+              <button id="page-brands-prev" class="carousel-btn" type="button" aria-label="Anterior">&#8592;</button>
+              <button id="page-brands-next" class="carousel-btn" type="button" aria-label="Siguiente">&#8594;</button>
+            </div>
+          </div>
+
+          <div id="page-brands-carousel" class="brands-carousel"></div>
+        </div>
+
+        <div class="filter-surface">
+          <div class="filter-surface__top">
+            <div id="brands-segment-pills" class="segment-pills"></div>
+            <div class="search-box">
+              <input id="brands-search-input" type="search" class="catalog-search" data-i18n-placeholder="products.search.brands" placeholder="Buscar marca..." />
+              <span id="brands-count-badge" class="catalog-count"></span>
+            </div>
+          </div>
+          <div id="brands-alpha-filter" class="alpha-bar"></div>
+        </div>
+
+        <div id="brands-catalog-grid" class="brands-clean-grid"></div>
+        <div id="brands-pagination" class="catalog-pagination"></div>
+      </section>
+
+      {{!-- =====================================================================
+           PANEL 2: PRODUCTOS — FILTRADO POR CATEGORÍA + BANNER DESTACADO + GRID
+           ===================================================================== --}}
+      <section id="panel-parts" class="catalog-panel container is-hidden">
+        <div class="filter-surface">
+          <div id="category-filter-pills" class="cat-pills-bar"></div>
+          <div class="search-box search-box--full">
+            <input id="parts-search-input" type="search" class="catalog-search" data-i18n-placeholder="products.search.parts" placeholder="Buscar repuesto..." />
+            <span id="parts-count-badge" class="catalog-count"></span>
+          </div>
+        </div>
+
+        {{!-- Banner único y limpio de la categoría seleccionada (con foto configurable) --}}
+        <div id="active-category-banner" class="active-category-banner"></div>
+
+        {{!-- Grid limpio y ordenado de repuestos filtrados --}}
+        <div id="parts-catalog-grid" class="parts-clean-grid"></div>
+        <div id="parts-pagination" class="catalog-pagination"></div>
+      </section>
+    </main>
+    {{> footer}}
+    <script type="module" src="/src/ts/main.ts"></script>
+  </body>
+</html>
