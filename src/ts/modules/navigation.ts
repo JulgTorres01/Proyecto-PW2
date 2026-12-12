@@ -21,14 +21,9 @@ export function initNavigation(): void {
   }
 
   // Highlight active page link
-  const path = window.location.pathname;
+  const page = window.location.pathname.split('/').pop() || 'index.html';
   document.querySelectorAll<HTMLAnchorElement>('.site-header__link').forEach((link) => {
-    const href = link.getAttribute('href') || '';
-    if (
-      (path.endsWith('productos.html') && href.includes('productos.html')) ||
-      (path.endsWith('contacto.html') && href.includes('contacto.html')) ||
-      ((path === '/' || path.endsWith('index.html')) && href === './index.html')
-    ) {
+    if (link.getAttribute('href') === `./${page}`) {
       link.classList.add('is-active');
     }
   });
