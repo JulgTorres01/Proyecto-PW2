@@ -22,6 +22,11 @@ const CATEGORY_ICONS: Record<string, string> = {
   electric: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M26 6L12 26h11l-3 16 16-22H25l1-14z"/></svg>`,
 };
 
+// Antepone la base del sitio (en GitHub Pages es /Proyecto-PW2/)
+function assetUrl(path: string): string {
+  return path.replace(/^\//, import.meta.env.BASE_URL);
+}
+
 function renderBrandSlideCard(b: BrandInfo, lang: 'es' | 'en'): string {
   const safeName = escapeHtml(b.name);
   const safeOrigin = escapeHtml(b.origin);
@@ -34,7 +39,7 @@ function renderBrandSlideCard(b: BrandInfo, lang: 'es' | 'en'): string {
   const mediaMarkup = b.image
     ? `
       <img
-        src="${escapeHtml(b.image)}"
+        src="${escapeHtml(assetUrl(b.image))}"
         alt="Logotipo de la marca automotriz ${safeName}"
         class="brand-slide-card__img"
         loading="lazy"
@@ -107,7 +112,7 @@ function initHomeCarousels(): void {
             </div>
             <div class="product-card__visual">
               <img
-                src="${escapeHtml(cat.image)}"
+                src="${escapeHtml(assetUrl(cat.image))}"
                 alt="Repuestos automotrices de la categoría ${catTitle}"
                 class="product-card__photo"
                 width="800"
@@ -334,7 +339,7 @@ function initFullCatalogPage(): void {
         const logoMarkup = b.image
           ? `
             <img
-              src="${escapeHtml(b.image)}"
+              src="${escapeHtml(assetUrl(b.image))}"
               alt="Logotipo de la marca automotriz ${safeName}"
               loading="lazy"
               decoding="async"
@@ -434,7 +439,7 @@ function initFullCatalogPage(): void {
         </div>
         <div class="cat-banner-card__media">
           <img
-            src="${escapeHtml(cat.image)}"
+            src="${escapeHtml(assetUrl(cat.image))}"
             alt="Repuestos automotrices destacados de ${catTitle}"
             class="cat-banner-card__img"
             width="800"
@@ -495,7 +500,7 @@ function initFullCatalogPage(): void {
           <article class="part-clean-card">
             <div class="part-clean-card__media">
               <img
-                src="${escapeHtml(resolvedImage)}"
+                src="${escapeHtml(assetUrl(resolvedImage))}"
                 alt="${safeName} — categoría ${safeCatLabel}"
                 class="part-clean-card__img"
                 width="800"
