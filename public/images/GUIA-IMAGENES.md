@@ -15,7 +15,7 @@ Todas las imágenes del sitio se guardan dentro de `public/images/`. Vite las si
 
 ## 3. Fotos de Categorías de Productos (Carrusel Principal y Catálogo)
 - **Carpeta:** `public/images/categories/`
-- **Archivos:** `motor.png`, `transmision.png`, `suspension.png`, `frenos.png`, `rodamientos.png`, `electrico.png` (600x450 px)
+- **Archivos:** `motor.jpg`, `transmision.jpg`, `suspension.jpg`, `frenos.jpg`, `rodamientos.jpg`, `electrico.jpg` (600x450 px)
 - **Dónde referenciarlas:** `src/ts/data/products.ts` en `PRODUCT_CATEGORIES` (campo `image`).
 
 ## 4. Fotos Individuales de Repuestos
